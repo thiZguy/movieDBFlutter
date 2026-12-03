@@ -176,4 +176,4 @@ Resultado: `flutter test` corre **12 tests, todos verdes**.
 
 ## Contacto
 
-- **Autor**: Santiago Montero (santiagojosemontero@gmail.com)
+- **Autor**: Santiago Montero (santiagojmontero@outlook.com)
